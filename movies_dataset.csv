@@ -1,0 +1,28 @@
+movie_id,title,language,genre,year,rating
+1,Baahubali: The Beginning,Telugu,Action,2015,8.0
+2,Baahubali 2: The Conclusion,Telugu,Action,2017,8.2
+3,RRR,Telugu,Action,2022,7.8
+4,Eega,Telugu,Fantasy,2012,7.7
+5,Pushpa: The Rise,Telugu,Action,2021,7.6
+6,Jersey,Telugu,Drama,2019,8.5
+7,Mahanati,Telugu,Biography,2018,8.5
+8,Arjun Reddy,Telugu,Drama,2017,8.0
+9,Rangasthalam,Telugu,Action,2018,8.4
+10,Athadu,Telugu,Action,2005,8.2
+11,Sita Ramam,Telugu,Romance,2022,8.6
+12,Kalki 2898 AD,Telugu,Sci-Fi,2024,7.9
+13,Hanu-Man,Telugu,Fantasy,2024,8.0
+14,Bommarillu,Telugu,Romance,2006,8.2
+15,Mayabazar,Telugu,Fantasy,1957,8.8
+16,Agent Sai Srinivasa Athreya,Telugu,Comedy,2019,8.4
+17,Pelli Choopulu,Telugu,Romance,2016,8.2
+18,Sankarabharanam,Telugu,Drama,1980,8.9
+19,The Dark Knight,English,Action,2008,9.0
+20,Inception,English,Sci-Fi,2010,8.8
+21,Interstellar,English,Sci-Fi,2014,8.6
+22,Spirited Away,Japanese,Animation,2001,8.6
+23,Parasite,Korean,Thriller,2019,8.6
+24,Pulp Fiction,English,Crime,1994,8.9
+25,The Matrix,English,Sci-Fi,1999,8.7
+26,Unknown Galactic Mission,English,Sci-Fi,2026,6.5
+27,Mystery of the Blue Hills,Telugu,Thriller,2025,7.0

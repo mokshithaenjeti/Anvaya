@@ -1,0 +1,8 @@
+{
+  "name": "Remix ANVAYA",
+  "description": "An intelligent movie companion and recommendation system with a stunning Netflix-inspired UI, powered by Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
